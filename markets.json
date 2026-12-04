@@ -1,0 +1,97 @@
+{
+  "updated_utc": "2026-12-19T17:25:05Z",
+  "source": "Yahoo Finance",
+  "assets": [
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "price": 47159.99,
+      "previous_close": 45702.73,
+      "change_pct": 3.19,
+      "low_52w": 40863.93,
+      "high_52w": 97860.6,
+      "all_time_high": 126198.0703,
+      "all_time_high_date": "2025-10-01",
+      "currency": "USD",
+      "market_time_utc": "2026-12-19T17:24:45Z"
+    },
+    {
+      "symbol": "GC=F",
+      "name": "Gold",
+      "price": 3677.9,
+      "previous_close": 3734.6,
+      "change_pct": -1.52,
+      "low_52w": 3425.2,
+      "high_52w": 5586.2,
+      "all_time_high": 5586.2002,
+      "all_time_high_date": "2026-01-01",
+      "currency": "USD",
+      "market_time_utc": "2026-12-18T21:59:56Z"
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "previous_close": 7196.6,
+      "change_pct": 1.46,
+      "low_52w": 6316.91,
+      "high_52w": 7844.52,
+      "all_time_high": 7844.52,
+      "all_time_high_date": "2026-09-01",
+      "currency": "USD",
+      "market_time_utc": "2026-12-18T21:40:32Z"
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "price": 24888.18,
+      "previous_close": 24420.2,
+      "change_pct": 1.92,
+      "low_52w": 20690.25,
+      "high_52w": 27722.75,
+      "all_time_high": 27722.75,
+      "all_time_high_date": "2026-08-01",
+      "currency": "USD",
+      "market_time_utc": "2026-12-18T22:15:59Z"
+    },
+    {
+      "symbol": "^TNX",
+      "name": "10-yr yield",
+      "price": 4.979,
+      "previous_close": 4.971,
+      "change_pct": 0.16,
+      "low_52w": 0.0,
+      "high_52w": 5.364,
+      "all_time_high": 12.02,
+      "all_time_high_date": "1985-01-01",
+      "currency": "USD",
+      "market_time_utc": "2026-12-18T19:59:54Z"
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "name": "Dollar index",
+      "price": 106.441,
+      "previous_close": 106.292,
+      "change_pct": 0.14,
+      "low_52w": 95.55,
+      "high_52w": 106.65,
+      "all_time_high": 164.72,
+      "all_time_high_date": "1985-01-01",
+      "currency": "USD",
+      "market_time_utc": "2026-12-18T21:59:58Z"
+    },
+    {
+      "symbol": "CL=F",
+      "name": "WTI oil",
+      "price": 80.69,
+      "previous_close": 80.91,
+      "change_pct": -0.27,
+      "low_52w": 55.76,
+      "high_52w": 119.48,
+      "all_time_high": 147.27,
+      "all_time_high_date": "2008-07-01",
+      "currency": "USD",
+      "market_time_utc": "2026-12-18T21:59:53Z"
+    }
+  ]
+}
